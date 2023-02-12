@@ -1,4 +1,3 @@
-# Iteration 1
 ## Big User Stories
 ### User Account
 >As an app user I want to be able to add and view my user information, and dietary restrictions/preferences.
@@ -85,8 +84,6 @@ Priority: High.
 ### Domain
 
 #### SaveRecipe.java
-
-#### SaveRecipeTest.java
 
 ### Objects
 
