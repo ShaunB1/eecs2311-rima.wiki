@@ -6,7 +6,7 @@
 Priority: High
 <br>Cost: 3 days
 
-**Detailed User Stories**
+#### Detailed User Stories
 
 * Create User Profile
     
@@ -35,7 +35,7 @@ Priority: High
 Priority: High
 <br>Cost: 4 days
 
-**Detailed User Stories**
+#### Detailed User Stories
 
 * Save Recipe to personal recipe collection
 
@@ -57,7 +57,7 @@ Priority: High
 Priority: High.
 <br>Cost: 7 days
 
-**Detailed User Stories**
+#### Detailed User Stories
 
 * Add Recipes to Personal Recipe Collection
 
@@ -80,4 +80,44 @@ Priority: High.
     <br>Cost: 2 days
 <br>
 
+## Packages
 
+### Domain
+
+#### SaveRecipe.java
+
+#### SaveRecipeTest.java
+
+### Objects
+
+#### Recipes.java
+
+#### User.java
+
+### Persistence
+
+#### DAO.java
+
+#### RecipeRepository.java
+
+#### RecipesDAOImpl.java
+
+#### UserDAO.java
+
+#### UserDAOImpl.java
+
+#### UserRepository.java
+
+### Presentation
+
+#### HomePage.java
+
+#### Login.java
+
+#### Main.java
+
+#### RecipeList.java
+
+#### SaveRecipesView.java
+
+#### SignUpPage.java
