@@ -107,7 +107,7 @@ This is the blueprint for creating User objects. Each User corresponds to a user
 ### Persistence
 
 #### DAO.java
-Interface to the Databases containing user and recipe information.
+Interface to the Databases containing user and recipe information. The user database is accessed through the data access object UserDAO which extends DAO<User> and is implemented by UserDAOImpl. The app's recipe database is accessed through the data access object DAO<Recipes> which is implemented by RecipesDAOImpl.
 
 #### RecipesDAOImpl.java
 
