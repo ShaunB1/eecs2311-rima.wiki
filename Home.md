@@ -7,4 +7,4 @@ RIMA is an application for managing recipes and ingredients. The app can be used
 
 [Iteration 2](https://github.com/ShaunB1/eecs2311-rima/wiki/Iteration-2)
 
-[Iteration 3](https://github.com/ShaunB1/eecs2311-rima/wiki/Home)    
+[Iteration 3](https://github.com/ShaunB1/eecs2311-rima/wiki/Iteration-3)    
